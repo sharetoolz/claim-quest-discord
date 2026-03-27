@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "Discord Token Extractor",
+    "version": "1.0",
+    "description": "Tự động lấy Discord Token và copy vào Clipboard để dùng cho tool auto-completer",
+    "permissions": [
+        "scripting",
+        "activeTab",
+        "clipboardWrite"
+    ],
+    "host_permissions": [
+        "*://*.discord.com/*"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    }
+}
