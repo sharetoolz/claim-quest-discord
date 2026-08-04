@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-CTDOTEAM - Discord Quest Auto-Completer
+zenjichen - Discord Quest Auto-Completer
 """
 
 import requests
